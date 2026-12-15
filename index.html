@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create an account with the registration form.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Registration Form</title>
+</head>
+<body>
+    <main class="page">
+        <section class="registration-card" aria-labelledby="form-title">
+            <div class="brand-mark" aria-hidden="true">R</div>
+            <p class="eyebrow">Create your account</p>
+            <h1 id="form-title">Join us today</h1>
+            <p class="intro">Complete each step to register.</p>
+
+            <ol class="step-indicators" aria-label="Registration progress">
+                <li class="step-indicator is-active" aria-current="step"><span>1</span><small>Intro</small></li>
+                <li class="step-indicator"><span>2</span><small>Contact</small></li>
+                <li class="step-indicator"><span>3</span><small>ID</small></li>
+                <li class="step-indicator"><span>4</span><small>Password</small></li>
+            </ol>
+            <p class="step-count" id="step-count" aria-live="polite">Step 1 of 4</p>
+
+            <form id="registration-form" novalidate>
+                <section class="form-step" aria-labelledby="intro-title">
+                    <h2 id="intro-title">Introduction</h2>
+                    <div class="field">
+                        <label for="username">Username</label>
+                        <input id="username" name="username" type="text" autocomplete="username" minlength="3" placeholder="Choose a username" required>
+                    </div>
+                    <div class="field">
+                        <label for="position">Position</label>
+                        <input id="position" name="position" type="text" autocomplete="organization-title" placeholder="e.g. Designer or Student" required>
+                    </div>
+                </section>
+
+                <section class="form-step" aria-labelledby="contact-title" hidden>
+                    <h2 id="contact-title">Contact details</h2>
+                    <div class="field">
+                        <label for="phone">Mobile phone number</label>
+                        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 123 4567" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    </div>
+                </section>
+
+                <section class="form-step" aria-labelledby="id-title" hidden>
+                    <h2 id="id-title">Identification</h2>
+                    <div class="field">
+                        <label for="valid-id">Valid ID number</label>
+                        <input id="valid-id" name="validId" type="text" autocomplete="off" placeholder="Enter your valid ID number" required>
+                    </div>
+                    <p class="field-note">Enter the number from a valid ID document.</p>
+                </section>
+
+                <section class="form-step" aria-labelledby="password-title" hidden>
+                    <h2 id="password-title">Create a password</h2>
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+                    </div>
+                    <div class="field">
+                        <label for="confirm-password">Confirm password</label>
+                        <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again" required>
+                    </div>
+                </section>
+
+                <div class="form-navigation">
+                    <button class="back-button" id="back-button" type="button" hidden>Back</button>
+                    <button class="next-button" id="next-button" type="submit">Next</button>
+                    <button class="next-button" id="submit-button" type="submit" hidden>Finish registration</button>
+                </div>
+                <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

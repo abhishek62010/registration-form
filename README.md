@@ -2,6 +2,10 @@
 
 A responsive, four-step registration form built with plain HTML, CSS, and JavaScript.
 
+## Live website
+
+https://abhishek62010.github.io/registration-form/
+
 ## Form steps
 
 1. **Intro** — username and position
